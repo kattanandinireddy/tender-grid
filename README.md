@@ -25,3 +25,7 @@ npm run dev
 ```
 
 Open `http://localhost:5173` in your browser.
+## Screenshots
+<img width="1900" height="837" alt="image" src="https://github.com/user-attachments/assets/6dfbd183-f1ae-464d-9940-027c1c3eb4a7" />
+
+<img width="1895" height="841" alt="image" src="https://github.com/user-attachments/assets/f3dc93e0-549f-4aed-84e6-599bc8997e1c" />
